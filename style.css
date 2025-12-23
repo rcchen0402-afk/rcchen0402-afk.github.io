@@ -1,0 +1,98 @@
+/* 引入 Google 字體 */
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;700&display=swap');
+
+body {
+    font-family: 'Noto Sans TC', sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background-color: #f0f9ff; /* 淺粉藍背景 */
+    color: #333;
+}
+
+/* 頁首：活潑的亮紫色漸層 */
+header {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 120px 20px;
+    text-align: center;
+    clip-path: ellipse(120% 100% at 50% 0%); /* 底部圓弧設計 */
+}
+
+header h1 {
+    font-size: 3rem;
+    margin-bottom: 10px;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+}
+
+/* 內容容器 */
+.container {
+    max-width: 700px;
+    margin: -60px auto 40px;
+    padding: 0 20px;
+}
+
+/* 活潑感卡片：更圓潤、陰影更柔和 */
+.card {
+    background: white;
+    padding: 35px;
+    margin-bottom: 25px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+    border: 2px solid #fff;
+    transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.card:hover {
+    transform: scale(1.03); /* 輕微放大 */
+    box-shadow: 0 15px 35px rgba(102, 126, 234, 0.2);
+}
+
+h2 {
+    color: #ff6b6b; /* 活潑的珊瑚紅 */
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+h2::before {
+    content: "✨"; /* 自動在標題前加小圖示 */
+}
+
+/* 技能標籤：彩色風格 */
+.tag {
+    background: #ffecd2;
+    color: #fc6076;
+    padding: 8px 18px;
+    border-radius: 50px;
+    margin: 6px;
+    display: inline-block;
+    font-weight: bold;
+    border: 2px solid #fc6076;
+    transition: 0.2s;
+}
+
+.tag:hover {
+    background: #fc6076;
+    color: white;
+}
+
+/* 連結按鈕化 */
+.contact-list a {
+    color: white;
+    background: #4facfe;
+    padding: 5px 15px;
+    border-radius: 10px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.contact-list a:hover {
+    background: #00f2fe;
+}
+
+footer {
+    text-align: center;
+    padding: 50px;
+    color: #aaa;
+}
